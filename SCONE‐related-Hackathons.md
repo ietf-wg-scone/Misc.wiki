@@ -1,5 +1,5 @@
 # IETF# 123 Hackathon
-* [SCONE](https://wiki.ietf.org/en/meeting/123/hackathon#SCONE)[(slides)](https://datatracker.ietf.org/meeting/123/materials/slides-123-hackathon-sessd-scone-hackathon-at-ietf-123-00.pdf)
+* [SCONE](https://wiki.ietf.org/en/meeting/123/hackathon#SCONE)     [(slides)](https://datatracker.ietf.org/meeting/123/materials/slides-123-hackathon-sessd-scone-hackathon-at-ietf-123-00.pdf)
 
 # IETF# 124 Hackathon
 * [SCONE](https://wiki.ietf.org/en/meeting/123/hackathon#SCONE)
